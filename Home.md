@@ -1,4 +1,4 @@
-## Welcome to the CargOS documentation wiki
+[CargOS](http://www.cargos.io/) can be downloaded from the [homepage](http://www.cargos.io/downloads/).
 
 ### Installation and upgrade
 
