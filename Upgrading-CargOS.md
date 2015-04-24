@@ -11,3 +11,4 @@ Due to the fact that CargOS heavily relies on pkgsrc, to install 3rd party tools
 
 The two commands above will ensure that all installed packages besides the base operating system will be upgraded on the persistent storage.
 
+XXXROBERT: Make the cargos-upgrade usage clear (perhaps typescript-like transcript)
