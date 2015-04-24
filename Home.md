@@ -2,6 +2,7 @@
 
 ### Installation and upgrade
 
+- [CargOS flavors](https://github.com/RedCoolBeans/CargOS/wiki/Flavors)
 - [Installation](https://github.com/RedCoolBeans/CargOS/wiki/Installation)
 - [Upgrade](https://github.com/RedCoolBeans/CargOS/wiki/Upgrading-CargOS)
 
