@@ -1,4 +1,4 @@
-# Install options for GargOS
+# Install options for CargOS
 
 ## Install CargOS on a hard disk 
 
