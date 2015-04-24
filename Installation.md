@@ -8,6 +8,10 @@ The specifications are highly dependant on the number and size of containers tha
 The CargOS system is never installed to disk like a traditional system. The disk is only used to store the CargOS image, bootloader and modified configuration files for `/etc` is [union mounted](http://en.wikipedia.org/wiki/Union_mount). Therefore the disk size requirements are very minimal and the only factor in deciding on storage is what resources are needed by the containers.
 
 ## Install options for CargOS
-### Installing CargOS on a hard disk 
+### Installing CargOS on a hard disk
+
+XXXROBERT: including screencast of installation
 
 ### Installing CargOS in the cloud
+
+XXXROBERT
