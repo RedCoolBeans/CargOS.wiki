@@ -1,0 +1,1 @@
+XXXROBERT: document which cloud-init options are supported, include a sample config, etc. perhaps also include a todo list of ci features we may want to support in the future.
