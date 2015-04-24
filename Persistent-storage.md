@@ -1,6 +1,5 @@
 # Persistent storage
 
-Even though CargOS is an in-memory operating system, it heavily relies on a persistent storage for local configuration and installing additional packages.
 If CargOS is booted on a machine where no persistent storage was configured before, the CargOS Setup Utility will be started where you can configure the system by answering some basic questions.
 
 The setup utility will create a btrfs volume using the selected disks and create several subvolumes by default:
