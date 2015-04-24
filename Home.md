@@ -7,7 +7,7 @@
 
 ### Configuration
 
-- [Cloud configuration](https://github.com/RedCoolBeans/CargOS/wiki/Upgrading-CargOS)
+- [Cloud configuration](https://github.com/RedCoolBeans/CargOS/wiki/Cloud-configuration)
 - [System configuration](https://github.com/RedCoolBeans/CargOS/wiki/Basic-configuration-using-rc.conf.)
 
 ### Packages
