@@ -54,3 +54,6 @@ CargOS is using pkgsrc (pkgin) as a package manager. In this wiki entry some bas
     processing local summary...
     updating database: 100%
     marking tmux-1.9a as non auto-removable
+
+
+XXXROBERT: make it clear we don't ship every package under the sun; only things important to run docker (like docker-compose) and basic system tools like tmux. Perhaps add a command that lists all packages?
