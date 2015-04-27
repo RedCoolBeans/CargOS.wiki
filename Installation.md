@@ -10,7 +10,7 @@ The CargOS system is never installed to disk like a traditional system. The disk
 ## Install options for CargOS
 ### Installing CargOS on a hard disk
 
-XXXROBERT: including screencast of installation
+[![IMAGE CargOS Installation](http://img.youtube.com/vi/iBNgIfC-204/0.jpg)](http://www.youtube.com/watch?v=iBNgIfC-204)
 
 ### Installing CargOS in the cloud
 
