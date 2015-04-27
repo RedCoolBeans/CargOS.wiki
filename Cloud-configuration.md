@@ -14,8 +14,7 @@ The following features are supported in the meta-data section:
 
 ### An example cloud-config file to setup two users and install some packages.
 
-`
-#cloud-config
+`#cloud-config
 users:
   - name: johndoe
     gecos: John Doe
@@ -32,5 +31,4 @@ users:
 
 packages:
   - tmux
-  - wget
-`
+  - wget`
