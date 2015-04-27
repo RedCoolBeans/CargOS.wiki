@@ -56,4 +56,4 @@ CargOS is using pkgsrc (pkgin) as a package manager. In this wiki entry some bas
     marking tmux-1.9a as non auto-removable
 
 
-XXXROBERT: make it clear we don't ship every package under the sun; only things important to run docker (like docker-compose) and basic system tools like tmux. Perhaps add a command that lists all packages?
+### CargOS is intended to be a minimal host system so the number of provided 3rd party packages are limited. If you can't find what you are looking for, please contact us.
