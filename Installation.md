@@ -14,4 +14,4 @@ The CargOS system is never installed to disk like a traditional system. The disk
 
 ### Installing CargOS in the cloud
 
-XXXROBERT
+[![IMAGE CargOS Cloud Installation](http://img.youtube.com/vi/o3jmP47xZfg/0.jpg)](http://www.youtube.com/watch?v=o3jmP47xZfg)
