@@ -56,4 +56,4 @@ CargOS is using pkgsrc (pkgin) as a package manager. In this wiki entry some bas
     marking tmux-1.9a as non auto-removable
 
 
-### CargOS is intended to be a minimal host system so the number of provided 3rd party packages are limited. If you can't find what you are looking for, please contact us.
+_CargOS is intended to be a minimal host system so the number of provided 3rd party packages are limited. If you can't find what you are looking for, please contact us._
