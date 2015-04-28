@@ -1,5 +1,5 @@
-[Download](http://www.cargos.io/downloads)
+[Download](https://www.cargos.io/downloads)
 
 [Issue tracker](https://github.com/RedCoolBeans/cargos-buildroot)
 
-[Contact](http://www.cargos.io/contact)
+[Contact](https://www.cargos.io/contact)
