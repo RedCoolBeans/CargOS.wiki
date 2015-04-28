@@ -1,1 +1,1 @@
-[CargOS](http://www.cargos.io/contact)
+[CargOS](https://www.cargos.io/contact)
