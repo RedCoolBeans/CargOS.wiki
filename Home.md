@@ -1,4 +1,4 @@
-[CargOS](http://www.cargos.io/) can be downloaded from the [homepage](http://www.cargos.io/downloads/).
+[CargOS](https://www.cargos.io/) can be downloaded from the [homepage](https://www.cargos.io/downloads/).
 
 ### Installation and upgrade
 
