@@ -17,4 +17,5 @@
 
 ### Additional information
 
+- [FAQ](https://github.com/RedCoolBeans/CargOS/wiki/FAQ)
 - [Persistent storage](https://github.com/RedCoolBeans/CargOS/wiki/Persistent-storage)
