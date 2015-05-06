@@ -6,7 +6,12 @@ To find the list of available keyboard maps please browse the `/usr/share/kmap` 
 
 ### _Which packages are currently available?_
 
-You can browse the currently available packages here: [Packages for the 2015.7 release.](http://download.cargos.io/2015.7/x86_64/packages/All/)
+The primary add-on packages we offer are:
+
+- [docker-compose](https://docs.docker.com/compose/)
+- [docker-machine](https://docs.docker.com/machine/)
+
+You can browse the full list of currently available packages here: [Packages for the 2015.7 release.](http://download.cargos.io/2015.7/x86_64/packages/All/)
 
 ### _Why is my question not listed here?_
 
