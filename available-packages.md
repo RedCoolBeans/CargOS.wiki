@@ -13,7 +13,6 @@ Configuration management
 
 Misc
 - [rsync](https://rsync.samba.org/)
-- [openvpn](https://openvpn.net/)
 - [sudo](http://www.sudo.ws/)
 - [tcpdump](http://www.tcpdump.org/)
 - [tmux](http://www.tcpdump.org/)
