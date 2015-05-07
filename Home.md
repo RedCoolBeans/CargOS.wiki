@@ -13,6 +13,7 @@
 
 ### Packages
 
+- [Available packages for CargOS] (https://github.com/RedCoolBeans/CargOS/wiki/available-packages)
 - [Using packages](https://github.com/RedCoolBeans/CargOS/wiki/Using-packages)
 
 ### Additional information
