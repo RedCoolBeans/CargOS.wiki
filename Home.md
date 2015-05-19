@@ -5,6 +5,7 @@
 - [CargOS images](https://github.com/RedCoolBeans/CargOS/wiki/Images)
 - [Installation](https://github.com/RedCoolBeans/CargOS/wiki/Installation)
 - [Upgrade](https://github.com/RedCoolBeans/CargOS/wiki/Upgrading-CargOS)
+  - [Upgrade to 2015.8](https://github.com/RedCoolBeans/CargOS/wiki/Upgrading-to-20158)
 
 ### Configuration
 
