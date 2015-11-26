@@ -15,3 +15,9 @@ If your are connected to a local network or the Internet through a router, set t
 Network interface configuration also happens in `/etc/rc.conf`. For example to configure the interface called ens3 to use dhcp, one would need to add `ifconfig_ens3=dhcp` to `/etc/rc.conf`.
 If a static configuration is preferred, one would use `ifconfig_ens3="inet 192.168.0.1 netmask 255.255.255.0"`.
 
+### Disk/partition management
+CargOS 2015.11 switched to using XFS on top of [LVM](http://www.sourceware.org/lvm2/). The default partitioning as automatically created by the installer allocates the largest chunk for the Docker layer storage in `/var/lib/docker`. To extend this or other volumes the following commands can be used:
+
+    lvextend -L+5G /dev/cargos/home
+    xfs_growfs -d /home
+
