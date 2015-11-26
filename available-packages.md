@@ -11,6 +11,7 @@ Configuration management
 - [Salt Minion](http://docs.saltstack.com/en/latest/ref/cli/salt-minion.html)
 
 Misc
+- [nginx](http://nginx.org/)
 - [rsync](https://rsync.samba.org/)
 - [sudo](http://www.sudo.ws/)
 - [tcpdump](http://www.tcpdump.org/)
