@@ -21,3 +21,10 @@ CargOS 2015.11 switched to using XFS on top of [LVM](http://www.sourceware.org/l
     lvextend -L+5G /dev/cargos/home
     xfs_growfs -d /home
 
+### Default user
+The CargOS installer does not create any users at the time of installation. Only the root user can be used by default
+to login to the system (local only) and then it is up to the system administrator to create users and groups. If required a sudo(8) package is available and can be installed with pkgin:
+
+    pkgin install sudo
+
+
